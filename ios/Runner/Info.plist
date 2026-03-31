@@ -2,6 +2,16 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<!-- 高德地图 API Key -->
+	<key>AMapApiKey</key>
+	<string>3c8cb78a1ca42655d631fa1a97732f2c</string>
+
+	<!-- 定位权限说明 -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>为了在你走到景点时自动为你讲解，我们需要知道你的位置</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>为了在你走到景点时自动为你讲解，我们需要知道你的位置</string>
+
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>CFBundleDevelopmentRegion</key>

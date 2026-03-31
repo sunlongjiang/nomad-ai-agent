@@ -10,9 +10,9 @@ import 'services/event_queue_service.dart';
 import 'screens/route_select_screen.dart';
 import 'theme.dart';
 
-// TODO: 替换为真实的 Supabase 配置
-const supabaseUrl = 'https://YOUR_PROJECT.supabase.co';
-const supabaseAnonKey = 'YOUR_ANON_KEY';
+const supabaseUrl = 'http://sbp-2zeew2s2k8lidw2y.supabase-vpc.opentrust.net';
+const supabaseAnonKey =
+    'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiYW5vbiIsInJlZiI6InNicC0yemVldzJzMms4bGlkdzJ5IiwiaXNzIjoic3VwYWJhc2UiLCJpYXQiOjE3NjU5NTc3MzgsImV4cCI6MjA4MTUzMzczOH0.GHR9gkvv0ErZK0oxDBQ2B5RWSwuTmSr6MVNOv02z6XQ';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
